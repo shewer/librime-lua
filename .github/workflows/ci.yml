@@ -12,3 +12,11 @@ jobs:
     with:
       repository: rime/librime
       rime_plugins: ${{ github.repository }}@${{ github.ref_name }}
+
+  linux:
+    uses: rime/librime/.github/workflows/linux-build.yml@master
+    with:
+      repository: rime/librime
+      rime_plugins: ${{ github.repository }}@${{ github.ref_name }}
+
+
